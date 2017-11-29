@@ -1,0 +1,52 @@
+# Basic information about git
+
+Basic information about Git you can find on [this](https://git-scm.com/about) official page. [There](https://git-scm.com/doc) are also some introduction sources. 
+
+# Setup
+## Download and installation
+First you have to install the Git software on your local computer. Basically you just need _Git_, which you can get [here](https://git-scm.com/downloads). There is also the option to install additional software like _Tortoise Git_ that provides a graphical user interface. In this introduction we just use the Git command line tool “Git CMD” and no additional graphical ui. If you are interested, you can find a collection of gui software on [this](https://git-scm.com/downloads/guis) site.
+## Configuration
+After the installation you need to do some configurations of Git. To list the currently used configurations open the Git CMD and use the command:
+
+`git config --list`
+
+Now it is time to set your username and your email address. This way it is clear which developer did which commit and people can contact you if they have a question or found a mistake. To set the two informations use the commands:
+
+`git config --global user.name "YOUR USERNAME"`
+
+`git config --global user.email "YOUR@USEREMAIL.COM"`
+
+In case you work behind a proxy server, as it happens often in companies, you have to add some additional proxy information with the following command:
+
+`git config --global http.proxy "https://USERNAME:PASSWORD@PROXYADDRESS"`
+
+The information you need is: 
+* Your username for login name for your account
+* Your passwort for your account
+* The IP address or domain of the proxy 
+
+If you need help to use a specific command you can get it with one of these two commands: 
+
+`git help <COMMAND>`
+
+`git <COMMAND> --help`
+
+
+# Workflows
+
+Here we describe just two possible workflows for contributing to the original BuildingControlLib. Of course Git can used in more ways than this, i.e. for version control of a project that is stored just on your local machine. Such cases we do not describe here.
+
+In both described ways we expect an existing server sided repository that you want to contribute to, i.e. an existing project on GitHub like the [BuildingControlLib](https://github.com/TechnicalBuildingSystems/BuildingControlLib).
+
+## Working with a branch 
+
+In this case you search for the URL of the project. In our case this would be "https://github.com/TechnicalBuildingSystems/BuildingControlLib". You can find it on the GitHub page of the project, via the button "Clone or download".
+
+
+## Working with a fork
+
+
+
+# Command reference
+
+# Helpful links
