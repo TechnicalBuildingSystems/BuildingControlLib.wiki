@@ -1,6 +1,6 @@
 # Basic information about git
 
-Basic information about Git you can find on [this](https://git-scm.com/about) official page. [There](https://git-scm.com/doc) are also some introduction sources. 
+Basic information about Git you can find on [this](https://git-scm.com/about) official page. [There](https://git-scm.com/doc) are also some introduction sources. Further information about interesting sources you can find in the last section.
 
 # Setup
 ## Download and installation
