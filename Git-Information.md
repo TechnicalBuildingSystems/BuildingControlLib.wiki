@@ -69,5 +69,21 @@ In this case you search for the URL of the project. In our case this would be "h
 
 
 # Command reference
+| Command | Result |
+|||
+| `git ` ||
+|`git help -a`||
+|`git help -g`||
+|`git help <COMMAND>`||
+|`git <COMMAND> --help`||
+|`git config --list`||
+|`git config --global VARIABLE "DATA"`||
+|``||
+|``||
+|``||
+
+
+
+
 
 # Helpful links
