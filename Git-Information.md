@@ -88,24 +88,24 @@ In this case you search for the URL of the project. In our case this would be "h
 | `git checkout BRANCHNAME`<sup>2</sup> | switch to the branch BRANCHNAME|
 | `git checkout -b BRANCHNAME` | create new branch BRANCHNAME and switch there (shorthand for 1 and 2) |
 | `todo` | todo |
-| `todo` | todo |
-| `todo` | todo |
 | `git status` | todo |
 | `git add` | todo |
 | `git commit` | todo |
-| `git pull` | todo |
-| `git fetch` | todo |
+| `todo` | todo |
+| `git pull` | shorthand for git fetch + git merge |
+| `git fetch` | update from remote |
 | `git merge` | todo |
-| `git pull origin next` | todo |
-| `git fetch origin` | todo |
-| `git merge origin next` | todo |
-| `git push` | todo |
+| `git pull origin next` | pull changes from the branch next of repository origin to your currently choosen working branch (same as two next commands together) |
+| `git fetch origin` | todo (notice that you might have to do git add + git commit afterwards, before git merge) |
+| `git merge origin/next` | todo |
+| `todo` | todo |
+| `git push` | works like git push <remote> IF a <remote> has been set OTHERWISE it works like git push origin|
 | `git push <remote>` | todo |
-| `git push origin` | todo |
-| `git push origin :` | todo |
-| `git push origin NAME` | todo |
-| `git push origin HEAD` | todo |
-| `git push origin HEAD:NAME` | todo |
+| `git push origin` | pushes the current active branch to the configured upstream IF it exists OTHERWISE an error occurs and nothing happens |
+| `git push origin :` | push MATCHING branches to origin |
+| `git push origin NAME` | find branch NAME locally and update branch NAME of origin or build it in case it doesn't exist |
+| `git push origin HEAD` | push current branch to same branch in origin |
+| `git push origin HEAD:NAME` | push current branch to branch NAME in origin |
 | `todo` | todo |
 | `todo` | todo |
 | `todo` | todo |
