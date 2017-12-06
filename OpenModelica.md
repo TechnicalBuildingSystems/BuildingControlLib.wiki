@@ -2,6 +2,15 @@
 
 # Installation 
 
+# Removed models to grant compatibility 
+
+* TesterTimeProgrammEnergyMode
+* TesterPriorityControl
+* TesterMacroSunblind
+* TesterRoomHeating
+* TesterRoomSunshade
+* TesterRoomHeatingSunshade
+
 # Virtualisation
 
 ## Available VMs
