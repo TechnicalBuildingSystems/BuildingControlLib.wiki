@@ -5,12 +5,14 @@
 # Virtualisation
 
 ## Available VMs
+
 * release: OpenModelica 1.11.0
 * stable: OpenModelica 1.12.0
 
 ## Using VirtualBox
 
 Here is a table of supported virtual machine formats you can import in VirtualBox
+
 | Format | Meaning of abbreveation | Provider |
 |:---|:---|:---|
 | `.vdi` | virtual disk image | VirtualBox |
