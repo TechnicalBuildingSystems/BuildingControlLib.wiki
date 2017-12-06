@@ -31,9 +31,9 @@ If you want the version control to ignore special files of your project, you can
 
 Inside this file you can list a specific file that should be ignored, or you can use wildcards to ignore complete groups of files:
 
-`fileIWantToIgnore.txt`
+`fileIWantToIgnore.txt` (ignore exactly this file)
 
-`*.c`
+`*.c` (ignore all files with the ending .c)
 
 You can see the syntax and a list of common commands grouped by usage if you just type:
 
