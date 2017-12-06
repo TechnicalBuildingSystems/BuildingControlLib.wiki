@@ -70,20 +70,44 @@ In this case you search for the URL of the project. In our case this would be "h
 
 # Command reference
 | Command | Result |
-|||
-| `git ` ||
-|`git help -a`||
-|`git help -g`||
-|`git help <COMMAND>`||
-|`git <COMMAND> --help`||
-|`git config --list`||
-|`git config --global VARIABLE "DATA"`||
-|``||
-|``||
-|``||
-
-
-
-
+|:---|:---|
+| `git ` | lists syntax and most common commands grouped by application |
+| `git help -a` | lists all available commands |
+| `git help -g` | lists all available concept guides |
+| `git help <COMMAND>` | get help for a special command |
+| `git <COMMAND> --help` | get help for a special command|
+| `git config --list` | list all configurations (PROPERTY=VALUE) |
+| `git config --global PROPERTY "VALUE"` | configure a property |
+| `git config --global user.name "USERNAME"` | configure the username |
+| `git config --global user.email "EMAIL_ADDRESS"` | configure the email address |
+| `git config --global http.proxy "IP_OR_DOMAIN"` | configure the proxy server |
+| `git remote` | show all tracked repositories |
+| `git remote -v` | show all tracked repositories verbosely |
+| `git branch -a` | show all local and remote branches |
+| `git branch BRANCHNAME`<sup>1</sup> | create new branch BRANCHNAME|
+| `git checkout BRANCHNAME`<sup>2</sup> | switch to the branch BRANCHNAME|
+| `git checkout -b BRANCHNAME` | create new branch BRANCHNAME and switch there (shorthand for 1 and 2) |
+| `todo` | todo |
+| `todo` | todo |
+| `todo` | todo |
+| `git status` | todo |
+| `git add` | todo |
+| `git commit` | todo |
+| `git pull` | todo |
+| `git fetch` | todo |
+| `git merge` | todo |
+| `git pull origin next` | todo |
+| `git fetch origin` | todo |
+| `git merge origin next` | todo |
+| `git push` | todo |
+| `git push <remote>` | todo |
+| `git push origin` | todo |
+| `git push origin :` | todo |
+| `git push origin NAME` | todo |
+| `git push origin HEAD` | todo |
+| `git push origin HEAD:NAME` | todo |
+| `todo` | todo |
+| `todo` | todo |
+| `todo` | todo |
 
 # Helpful links
