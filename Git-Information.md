@@ -25,6 +25,16 @@ The information you need is:
 * The passwort for your account
 * The IP address or domain of the proxy 
 
+If you want the version control to ignore special files of your project, you can do this by adding a special file to your working directory called: 
+
+`.gitignore`
+
+Inside this file you can list a specific file that should be ignored, or you can use wildcards to ignore complete groups of files:
+
+`fileIWantToIgnore.txt`
+
+`*.c`
+
 You can see the syntax and a list of common commands grouped by usage if you just type:
 
 `git` 
