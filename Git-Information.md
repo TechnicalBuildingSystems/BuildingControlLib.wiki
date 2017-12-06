@@ -21,9 +21,13 @@ In case you work behind a proxy server, as it happens often in companies, you ha
 `git config --global http.proxy "https://USERNAME:PASSWORD@PROXYADDRESS"`
 
 The information you need is: 
-* Your username for login name for your account
-* Your passwort for your account
+* The username for your account
+* The passwort for your account
 * The IP address or domain of the proxy 
+
+You can see the syntax and a list of common commands grouped by usage if you just type:
+
+`git` 
 
 If you need help to use a specific command you can get it with one of these two commands: 
 
@@ -31,10 +35,17 @@ If you need help to use a specific command you can get it with one of these two 
 
 `git <COMMAND> --help`
 
+A list of available commands you can get with: 
+
+`git help -a`
+
+A list of different available concept guides you can access via:
+
+`git help -g`
 
 # Workflows
 
-Here we describe just two possible workflows for contributing to the original BuildingControlLib. Of course Git can used in more ways than this, i.e. for version control of a project that is stored just on your local machine. Such cases we do not describe here.
+Here are described just two possible workflows for contributing to the original BuildingControlLib. Of course Git can used in more ways than this, i.e. for version control of a project that is stored just on your local machine. Such cases we do not describe here.
 
 In both described ways we expect an existing server sided repository that you want to contribute to, i.e. an existing project on GitHub like the [BuildingControlLib](https://github.com/TechnicalBuildingSystems/BuildingControlLib).
 
