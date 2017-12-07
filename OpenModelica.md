@@ -4,9 +4,15 @@
 
 # Removed models to grant compatibility 
 
-* TesterTimeProgrammEnergyMode
+* TestRoomWithAutomationVDI3813
+* TesterTimeProgramEnergyMode
+* TimeProgramEnergyMode
+* TimeProgramEnergyModeFunctionality
 * TesterPriorityControl
+* PriorityControl
+* PriorityControlFunctionality
 * TesterMacroSunblind
+* MacroSunblind
 * TesterRoomHeating
 * TesterRoomSunshade
 * TesterRoomHeatingSunshade
