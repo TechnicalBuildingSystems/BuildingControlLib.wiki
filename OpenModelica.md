@@ -4,6 +4,8 @@
 
 # Removed models to grant compatibility 
 
+In comparison to the master branch these models have been removed to guarantee the library working with OpenModelica 1.11.0.
+
 * TestRoomWithAutomationVDI3813
 * TesterTimeProgramEnergyMode
 * TimeProgramEnergyMode
