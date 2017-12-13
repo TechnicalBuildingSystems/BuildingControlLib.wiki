@@ -20,7 +20,7 @@ If you got an compilation error or you want to assure the right settings, after 
 
 # Configurations
 
-If your work depends on one or more libraries it is great relief to load all the essential libraries at the startup of Dymola. Therefore you have to build and run a script or configure and run an existing script. Existing scripts you can find at this places when using Windows 7
+If your work depends on one or more libraries it is great relief to load all the essential libraries at the startup of Dymola. Therefore you have to build and run a script or configure and run an existing script. Existing scripts you can find at this places when using Windows 7:
 
 `C:\Users\<USERNAME>\AppData\Roaming\Dynasim\`
 
