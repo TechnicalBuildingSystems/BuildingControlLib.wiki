@@ -8,7 +8,7 @@ First the Dymola software should be installed. There are several different versi
 
 ## Dymola License
 
-The next step is to enter your license in Dymola to use it without restrictions. For that you start Dymola and choose the tab **Help**, then **License**. In the new window you choose tab **Setup**. Depending on your license type you can enter the path to a license file or the address to a license server. 
+The next step is to enter your license in Dymola to use it without restrictions. For that you start Dymola and choose the tab **Help**, then **License**. In the new window you choose tab **Setup**. Depending on your license type you can enter the path to a license file or the address of a license server. 
 
 ## C-Compiler
 
