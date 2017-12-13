@@ -14,3 +14,7 @@ Automatically load libraries at the startup
 [Claytex Blog](http://www.claytex.com/category/blog/)
 
 [Claytex Blog - Getting started](http://www.claytex.com/category/blog/getting-started/)
+
+[Modelon Blog](http://www.modelon.com/blog/)
+
+[Modelon Blog - Tips and Tricks](http://www.modelon.com/blog/category/tips-tricks/)
