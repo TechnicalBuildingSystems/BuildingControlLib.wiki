@@ -20,11 +20,21 @@ If you got an compilation error or you want to assure the right settings, after 
 
 # Configurations
 
-If your work depends on one or more libraries it is great relief to load all the essential libraries at the startup of Dymola. Therefore you have to configure a existing script which you will find at this place:
+If your work depends on one or more libraries it is great relief to load all the essential libraries at the startup of Dymola. Therefore you have to build and run a script or configure and run an existing script. Existing scripts you can find at this places:
+
+`C:\Users\<USERNAME>\AppData\Roaming\Dynasim\`
+
+There you will find one **.mos** file `settings.mos`. 
 
 `C:\Users\<USERNAME>\AppData\Roaming\Dynasim\`
 
 There you will find two **.mos** files `setup.mos` and `settings.mos`. 
+
+Inside the scripts you have to enter the following code for loading a library:
+
+`openModel(C:\PATH\TO\THE\LIBRARY\package.mo);`
+
+If it doesn't load automatically, create a link and put it on your desktop, then right click the file and choose **Open with...** and choose your preferred Dymola. 
 
 # Helpful links
 
@@ -35,3 +45,5 @@ There you will find two **.mos** files `setup.mos` and `settings.mos`.
 [Modelon Blog](http://www.modelon.com/blog/)
 
 [Modelon Blog - Tips and Tricks](http://www.modelon.com/blog/category/tips-tricks/)
+
+[Compatible C-Compilers](https://www.3ds.com/de/produkte-und-services/catia/produkte/dymola/c-compiler/)
