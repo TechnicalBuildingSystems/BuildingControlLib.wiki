@@ -10,5 +10,7 @@ In this section the basic steps of the installation proces are mentioned
 Automatically load libraries at the startup
 
 # Helpful links
+
 [Claytex Blog](http://www.claytex.com/category/blog/)
+
 [Claytex Blog - Getting started](http://www.claytex.com/category/blog/getting-started/)
