@@ -1,13 +1,30 @@
 # Installation
-In this section the basic steps of the installation proces are mentioned
+
+In this section the basic steps of the installation process are mentioned.
+
 ## Dymola Environment
 
-## Licence Management
+First the Dymola software should be installed. There are several different versions available. The different versions of Dymola come with different versions of the Modelica library. We recommend the **Dymola 2017 FD01** which has **Modelica v3.2.2** integrated and thus is compatible with the BuildingControlLib.
+
+## Dymola License
+
+The next step is to enter your license in Dymola to use it without restrictions. For that you start Dymola and choose the tab **Help**, then **License**. In the new window you choose tab **Setup**. Depending on your license type you can enter the path to a license file or the address to a license server. 
 
 ## C-Compiler
 
+Furthermore it is required to have a suitable C compiler installed on your system. It is possible but not guaranteed that Dymola finds a suitable installed compiler automatically. 
+
+A list of possible C compilers is available [here](https://www.3ds.com/de/produkte-und-services/catia/produkte/dymola/c-compiler/). 
+
+If you got an compilation error or you want to assure the right settings, after you installed a compiler, open Dymola and choose the **Simulation** tab, followed by the **Setup** icon for simulation setup. In the new window you will find the tab **Compiler** where the necessary settings can be done.
+
 # Configurations
-Automatically load libraries at the startup
+
+If your work depends on one or more libraries it is great relief to load all the essential libraries at the startup of Dymola. Therefore you have to configure a existing script which you will find at this place:
+
+`C:\Users\<USERNAME>\AppData\Roaming\Dynasim\`
+
+There you will find two **.mos** files `setup.mos` and `settings.mos`. 
 
 # Helpful links
 
