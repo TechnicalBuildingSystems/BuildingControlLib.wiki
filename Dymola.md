@@ -1,6 +1,6 @@
 # Installation
 
-In this section the basic steps of the installation process are mentioned.
+In this section the basic steps of the installation process of the **Dymola** development environment are mentioned.
 
 ## Dymola Environment
 
@@ -20,7 +20,7 @@ If you got an compilation error or you want to assure the right settings, after 
 
 # Configurations
 
-If your work depends on one or more libraries it is great relief to load all the essential libraries at the startup of Dymola. Therefore you have to build and run a script or configure and run an existing script. Existing scripts you can find at this places when using Windows 7:
+If your work depends on one or more libraries it is great relief to load all the essential libraries at the startup of Dymola. Therefore you have to build and run a script or configure and run an existing script. Existing scripts you can find at this places when using **Windows 7** operating system:
 
 `C:\Users\<USERNAME>\AppData\Roaming\Dynasim\`
 
@@ -34,7 +34,9 @@ Inside the scripts you have to enter the following code for loading a library:
 
 `openModel(C:\PATH\TO\THE\LIBRARY\package.mo);`
 
-If it doesn't load automatically, create a link and put it on your desktop, then right click the file and choose **Open with...** and choose your preferred Dymola. 
+At least in Dymola 2012 the existing scripts where automatically executed at every startup, which made it really comfortable to enter the commands there. It seems in Dymola 2017 it is not possible any more. At least I have not found any file that is automatically executed by Dymola 2017 until now. 
+If the mos script doesn't load automatically, create a link and put it on your desktop, then right click the file, choose **Open with...** and choose your preferred Dymola. 
+Start Dymola always via this script, if you want the libraries to be loaded.
 
 # Helpful links
 
